@@ -4,18 +4,11 @@
 
 <br><br>
 
-![Visitas](https://komarev.com/ghpvc/?username=Petronio-Jr&label=Visitas&color=7c3aed&style=for-the-badge)
 ![Nível 19, 2 jogos, 3 semestres](./chips.svg)
 
 <br>
 
-Sou estudante da **Unifal-MG** 🎓 desde 2025 e **GameDev** nas horas vagas 👾
-
-Apaixonado por jogos e coisas nerds, focado nos meus afazeres 🎯
-
-🎮 Jogo favorito: **The Last of Us Part II** · 🗡️ Obra favorita: **Berserk**
-
-🏆 Meta atual: **concluir a faculdade**
+<img src="./sobre.svg" width="100%" alt="Estudante da Unifal-MG desde 2025 e GameDev nas horas vagas. Apaixonado por jogos e coisas nerds, focado nos afazeres. Jogo favorito: The Last of Us Part II. Obra favorita: Berserk. Meta atual: concluir a faculdade." />
 
 <br><br><br>
 
@@ -23,11 +16,28 @@ Apaixonado por jogos e coisas nerds, focado nos meus afazeres 🎯
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=godot,c,cpp,java,haskell,blender,vscode,idea,git&theme=dark&perline=9" width="90%" alt="GDScript/Godot, C, C++, Java, Haskell, Blender, VS Code, IntelliJ, Git" />
+**Linguagens**
+
+<p>
+<img src="./gdscript.svg" width="64" alt="GDScript" title="GDScript" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=c" width="64" alt="C" title="C" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=cpp" width="64" alt="C++" title="C++" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=java" width="64" alt="Java" title="Java" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=haskell" width="64" alt="Haskell" title="Haskell" />&nbsp;&nbsp;
+<img src="./prolog.svg" width="64" alt="Prolog" title="Prolog" />
+</p>
 
 <br>
 
-<p><img src="./prolog.svg" alt="Prolog" /></p>
+**Ferramentas**
+
+<p>
+<img src="https://skillicons.dev/icons?i=godot" width="64" alt="Godot" title="Godot" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=blender" width="64" alt="Blender" title="Blender" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode" width="64" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=idea" width="64" alt="IntelliJ" title="IntelliJ" />&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" width="64" alt="Git" title="Git" />
+</p>
 
 <br><br><br>
 
