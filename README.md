@@ -1,113 +1,70 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f12,50:4c1d95,100:7c3aed&height=200&section=header&text=Overlevel&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=GameDev%20%7C%20Estudante%20%7C%20Nerd&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Overlevel" />
+<img src="./banner.svg" width="100%" alt="Fala, player! Eu sou o Overlevel" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&lines=Fala%2C+player!+%F0%9F%91%BE;Jogador+nas+horas+vagas;Dev+de+jogos+o+resto+do+tempo;Press+START+to+continue" alt="Fala, player!" />
+<br><br>
 
-<br>
-
-![Nível](https://img.shields.io/badge/N%C3%8DVEL-19-5b21b6?style=for-the-badge&labelColor=171a21)
-![Classe](https://img.shields.io/badge/CLASSE-GameDev-5b21b6?style=for-the-badge&labelColor=171a21)
-![Unifal](https://img.shields.io/badge/UNIFAL--MG-2025-5b21b6?style=for-the-badge&labelColor=171a21)
-
-</div>
+![Visitas](https://komarev.com/ghpvc/?username=Petronio-Jr&label=Visitas&color=7c3aed&style=for-the-badge)
+![Nível 19, 2 jogos, 3 semestres](./chips.svg)
 
 <br>
 
-<table align="center">
-<tr>
-<td width="34%" valign="top">
+Sou estudante da **Unifal-MG** 🎓 desde 2025 e **GameDev** nas horas vagas 👾
 
-### 🎮 Sobre mim
+Apaixonado por jogos e coisas nerds, focado nos meus afazeres 🎯
 
-- Estudante da **Unifal-MG** desde 2025
-- **GameDev** nas horas vagas
-- Apaixonado por jogos e coisas nerds
-- Focado nos meus afazeres
+🎮 Jogo favorito: **The Last of Us Part II** · 🗡️ Obra favorita: **Berserk**
 
-</td>
-<td width="33%" valign="top">
+🏆 Meta atual: **concluir a faculdade**
 
-### 📊 Status
+<br><br><br>
 
-| Atributo | Valor |
-|---|:---:|
-| **Nível** | `19` |
-| **Anos de curso** | `2` |
-| **Jogos produzidos** | `2` |
-| **Semestres concluídos** | `3` |
-
-</td>
-<td width="33%" valign="top">
-
-### 👾 Extras
-
-- Jogo favorito: *The Last of Us Part II*
-- Obra favorita: *Berserk*
-- Meta atual: *Concluir a faculdade*
-
-</td>
-</tr>
-</table>
+<p><img src="./t-stack.svg" width="600" alt="Arsenal" /></p>
 
 <br>
 
-## 🗺️ Quest principal
-
-> **Jogo grande para a Steam** 🚀
-> Lançamento previsto para **2027 ou 2028**
->
-> ![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-7c3aed?style=for-the-badge&labelColor=171a21)
+<img src="https://skillicons.dev/icons?i=godot,c,cpp,java,haskell,blender,vscode,idea,git&theme=dark&perline=9" width="90%" alt="GDScript/Godot, C, C++, Java, Haskell, Blender, VS Code, IntelliJ, Git" />
 
 <br>
 
-## 🕹️ Minigame: Bug Hunt
+<p><img src="./prolog.svg" alt="Prolog" /></p>
 
-<div align="center">
+<br><br><br>
 
-<a href="https://SEU_USUARIO.github.io/SEU_USUARIO/">
+<p><img src="./t-quest.svg" width="600" alt="Quest Principal" /></p>
+
+<br>
+
+**Um jogo grande para a Steam**, já em desenvolvimento 🚀<br>
+Lançamento previsto para **2027 ou 2028**
+
+<br><br><br>
+
+<p><img src="./t-game.svg" width="600" alt="Bug Hunt" /></p>
+
+<br>
+
+<a href="https://petronio-jr.github.io/Petronio-Jr/">
   <img src="./jogo.svg" width="100%" alt="Clique para jogar Bug Hunt" />
 </a>
 
-**[▶ JOGAR AGORA](https://SEU_USUARIO.github.io/SEU_USUARIO/)**
+<br><br><br>
 
-</div>
-
-<br>
-
-## 🎒 Inventário
-
-<div align="center">
-
-### 🛠️ Linguagens
-
-![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
-![Prolog](https://img.shields.io/badge/Prolog-E61B23?style=for-the-badge)
-
-### 🧰 Ferramentas
-
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+<p><img src="./t-stats.svg" width="600" alt="Meus Status" /></p>
 
 <br>
 
-## 🐍 Minhas contribuições
+<p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Petronio-Jr&theme=dracula" height="180" alt="Estatísticas do GitHub" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Petronio-Jr&theme=dracula" height="180" alt="Linguagens mais usadas" />
+</p>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/snake.svg" width="100%" alt="Cobrinha comendo o gráfico de contribuições" />
-</div>
+<br><br>
 
-<div align="center">
+<p><img src="https://streak-stats.demolab.com?user=Petronio-Jr&locale=pt_BR&hide_border=true&background=171225&ring=a855f7&fire=c084fc&currStreakLabel=c084fc&sideLabels=a855f7&currStreakNum=ffffff&sideNums=ffffff&dates=a78bfa" alt="Sequência de contribuições" /></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0f0f12&height=110&section=footer" width="100%" alt="" />
+<br><br>
+
+<p><img src="https://raw.githubusercontent.com/Petronio-Jr/Petronio-Jr/output/snake.svg" width="100%" alt="Cobrinha comendo o gráfico de contribuições" /></p>
 
 </div>
