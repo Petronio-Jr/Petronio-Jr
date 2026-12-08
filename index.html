@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bug Hunt</title>
+<style>
+body{margin:0;background:#0f0f12;color:#fff;font:bold 16px monospace;text-align:center;padding:12px}
+canvas{width:100%;max-width:min(456px,60vh);border:3px solid #7c3aed;border-radius:8px;touch-action:none}
+#pad{display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;margin-top:10px}
+button{height:48px;background:#4c1d95;color:#fff;border:0;border-radius:8px;font-size:20px;touch-action:manipulation}
+h1{margin:4px;color:#a78bfa}
+</style>
+</head>
+<body>
+<h1>BUG HUNT</h1>
+<p id="hud"></p>
+<canvas id="c" width="456" height="456"></canvas>
+<p>Setas, WASD ou botões. O café ☕ deixa você esmagar os bugs.</p>
+<div id="pad">
+<span></span><button data-d="0,-1">▲</button><span></span>
+<button data-d="-1,0">◀</button><button data-d="0,1">▼</button><button data-d="1,0">▶</button>
+</div>
+<script>
+const MAP=[
+"###################",
+"#o.......#.......o#",
+"#.##.###.#.###.##.#",
+"#.................#",
+"#.##.#.#####.#.##.#",
+"#....#...#...#....#",
+"####.###.#.###.####",
+"#........ ........#",
+"#.##.#.## ##.#.##.#",
+"#....#.#   #.#....#",
+"#.##.#.#####.#.##.#",
+"#.................#",
+"#.##.###.#.###.##.#",
+"#o.#.....P.....#.o#",
+"##.#.#.#####.#.#.##",
+"#....#...#...#....#",
+"#.######.#.######.#",
+"#.................#",
+"###################"];
+const S=24,ctx=document.getElementById('c').getContext('2d');
+const DIRS=[[1,0],[-1,0],[0,1],[0,-1]];
+let grid,hero,bugs,score,lives,power,left,state='start',tick=0;
+const open=(x,y)=>grid[y]&&grid[y][x]!==undefined&&grid[y][x]!=='#';
+
+function spawn(){
+  hero={x:9,y:13,d:[0,0],next:[0,0]};
+  bugs=[[8,9,'#f87171'],[9,9,'#fb923c'],[10,9,'#4ade80']].map(([x,y,c])=>({x,y,c,hx:x,hy:y,d:[0,0]}));
+  power=0;
+}
+function reset(){
+  grid=MAP.map(r=>[...r.replace('P',' ')]);
+  left=grid.flat().filter(c=>c==='.'||c==='o').length;
+  score=0;lives=3;spawn();
+}
+function turn(d){
+  if(state!=='play'){if(state!=='start')reset();state='play';}
+  hero.next=d;
+}
+function collide(){
+  for(const b of bugs){
+    if(b.x!==hero.x||b.y!==hero.y)continue;
+    if(power){score+=200;b.x=b.hx;b.y=b.hy;b.d=[0,0];}
+    else{if(--lives<=0)state='over';else spawn();return;}
+  }
+}
+function moveBug(b){
+  let opts=DIRS.filter(([dx,dy])=>open(b.x+dx,b.y+dy));
+  const fwd=opts.filter(([dx,dy])=>dx!==-b.d[0]||dy!==-b.d[1]);
+  if(fwd.length)opts=fwd;
+  const dist=([dx,dy])=>Math.abs(b.x+dx-hero.x)+Math.abs(b.y+dy-hero.y);
+  opts.sort((a,c)=>(dist(a)-dist(c))*(power?-1:1));
+  b.d=Math.random()<.65?opts[0]:opts[Math.random()*opts.length|0];
+  b.x+=b.d[0];b.y+=b.d[1];
+}
+function step(){
+  if(state!=='play')return;
+  tick++;
+  if(open(hero.x+hero.next[0],hero.y+hero.next[1]))hero.d=hero.next;
+  if(open(hero.x+hero.d[0],hero.y+hero.d[1])){hero.x+=hero.d[0];hero.y+=hero.d[1];}
+  const c=grid[hero.y][hero.x];
+  if(c==='.'||c==='o'){
+    grid[hero.y][hero.x]=' ';left--;score+=c==='o'?50:10;
+    if(c==='o')power=45;
+  }
+  collide();
+  if(state==='play'&&(power?tick%2:tick%5)){bugs.forEach(moveBug);collide();}
+  if(power)power--;
+  if(!left)state='win';
+}
+function draw(){
+  ctx.fillStyle='#0f0f12';ctx.fillRect(0,0,456,456);
+  ctx.textAlign='center';ctx.textBaseline='middle';
+  grid.forEach((r,y)=>r.forEach((c,x)=>{
+    const px=x*S,py=y*S;
+    if(c==='#'){ctx.fillStyle='#4c1d95';ctx.fillRect(px+2,py+2,S-4,S-4);}
+    if(c==='.'){ctx.fillStyle='#facc15';ctx.fillRect(px+10,py+10,4,4);}
+    if(c==='o'){ctx.font='18px serif';ctx.fillStyle='#fff';ctx.fillText('☕',px+12,py+13);}
+  }));
+  const hx=hero.x*S,hy=hero.y*S;
+  ctx.fillStyle=power?'#fff':'#a78bfa';ctx.fillRect(hx+3,hy+3,18,18);
+  ctx.fillStyle='#0f0f12';ctx.fillRect(hx+6,hy+8,12,6);
+  ctx.fillStyle='#4ade80';ctx.fillRect(hx+12,hy+9,4,4);
+  for(const b of bugs){
+    const x=b.x*S+12,y=b.y*S+12;
+    ctx.strokeStyle=ctx.fillStyle=power?'#38bdf8':b.c;ctx.lineWidth=2;
+    ctx.beginPath();
+    for(const k of [-7,0,7]){ctx.moveTo(x-11,y+k);ctx.lineTo(x+11,y-k);}
+    ctx.stroke();
+    ctx.beginPath();ctx.ellipse(x,y,6,8,0,0,7);ctx.fill();
+  }
+  if(state!=='play'){
+    ctx.fillStyle='#000c';ctx.fillRect(0,180,456,96);
+    ctx.fillStyle='#fff';ctx.font='bold 24px monospace';
+    ctx.fillText({start:'PRESS START',over:'GAME OVER',win:'LEVEL UP!'}[state],228,212);
+    ctx.font='14px monospace';ctx.fillText('Aperte uma direção para jogar',228,248);
+  }
+  document.getElementById('hud').textContent=`XP: ${score}  |  Vidas: ${lives}`;
+}
+const KEYS={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0],w:[0,-1],s:[0,1],a:[-1,0],d:[1,0]};
+addEventListener('keydown',e=>{const d=KEYS[e.key]||KEYS[e.key.toLowerCase()];if(d){e.preventDefault();turn(d);}});
+document.querySelectorAll('button').forEach(b=>b.addEventListener('pointerdown',()=>turn(b.dataset.d.split(',').map(Number))));
+reset();draw();
+setInterval(()=>{step();draw();},160);
+</script>
+</body>
+</html>
