@@ -4,7 +4,7 @@
 
 <br><br>
 
-![Nível 19, 2 jogos, 3 semestres](./chips.svg)
+![Nível 19, 2 jogos, 4 semestres](./chips.svg)
 
 <br>
 
