@@ -104,142 +104,33 @@
       <circle cx="620" cy="30" r="3" fill="#fff" />
     </g>
 
-    <circle class="f" style="animation-delay:-3.0s" cx="443" cy="212" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-2.2s" cx="458" cy="256" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-1.5s" cx="39" cy="267" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-0.2s" cx="215" cy="289" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-3.8s" cx="231" cy="225" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-3.0s" cx="869" cy="269" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-1.4s" cx="393" cy="277" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-1.0s" cx="503" cy="223" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-2.4s" cx="829" cy="257" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-3.4s" cx="67" cy="265" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-3.8s" cx="123" cy="236" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-1.4s" cx="655" cy="256" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-3.7s" cx="378" cy="245" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-3.7s" cx="588" cy="221" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-1.2s" cx="354" cy="249" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-0.7s" cx="110" cy="290" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-0.6s" cx="735" cy="249" r="3" fill="#fde68a" />
-    <circle class="f" style="animation-delay:-4.0s" cx="195" cy="216" r="3" fill="#fde68a" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite" />
-      <rect x="75" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="80" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="85" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="90" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="95" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="100" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="105" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="110" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="115" y="165" width="5" height="5" fill="#c084fc" />
-      <rect x="70" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="75" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="85" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="90" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="95" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="100" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="110" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="115" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="120" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="70" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="90" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="95" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="105" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="115" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="120" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="70" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="75" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="85" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="90" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="95" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="100" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="110" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="115" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="120" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="70" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="75" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="80" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="85" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="105" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="110" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="115" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="120" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="70" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="75" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="80" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="110" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="115" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="120" y="190" width="5" height="5" fill="#c084fc" />
-    </g>
+    
 
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite" />
-      <rect x="245" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="250" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="240" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="245" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="250" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="235" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="240" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="245" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="215" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="230" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="235" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="240" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="220" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="225" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="230" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="235" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="225" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="230" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="220" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="225" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="230" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="235" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="215" y="205" width="5" height="5" fill="#c084fc" />
-      <rect x="220" y="205" width="5" height="5" fill="#c084fc" />
-      <rect x="235" y="205" width="5" height="5" fill="#c084fc" />
-    </g>
+    
 
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4.5s" repeatCount="indefinite" />
-      <rect x="630" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="635" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="640" y="170" width="5" height="5" fill="#c084fc" />
-      <rect x="635" y="175" width="5" height="5" fill="#c084fc" />
-      <rect x="630" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="635" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="640" y="180" width="5" height="5" fill="#c084fc" />
-      <rect x="625" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="645" y="185" width="5" height="5" fill="#c084fc" />
-      <rect x="620" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="625" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="630" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="635" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="640" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="650" y="190" width="5" height="5" fill="#c084fc" />
-      <rect x="620" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="625" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="630" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="635" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="640" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="645" y="195" width="5" height="5" fill="#c084fc" />
-      <rect x="625" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="630" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="635" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="640" y="200" width="5" height="5" fill="#c084fc" />
-      <rect x="645" y="200" width="5" height="5" fill="#c084fc" />
-    </g>
+    
 
-    <path d="M180 0L150 70H175L140 150" fill="none" stroke="#e9d5ff" stroke-width="4" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;0;1;0" keyTimes="0;.85;.88;.91;.94;1" dur="4s" repeatCount="indefinite" />
-    </path>
+    
 
-    <g font-family="monospace" font-weight="bold" text-anchor="middle" fill="#fff">
-      <text x="450" y="95" font-size="43">Fala, player! Eu sou o Overlevel</text>
-      <text x="450" y="140" font-size="30">GameDev em evolução</text>
-    </g>
+    <g font-family="Segoe UI,Arial,sans-serif"  fill="#fff"><text x="50" y="90" font-size="42" font-weight="600">Petrônio Dias de Carvalho Jr</text><text x="50" y="128" font-size="22" fill="#e9d5ff">Cientista da Computação e GameDev  |  Estudante da UNIFAL-MG</text></g>
   </g>
 </svg>
