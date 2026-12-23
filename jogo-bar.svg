@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 170">
+<style>
+text{font-family:monospace;font-weight:bold;text-anchor:middle}
+.t{animation:blink 1s steps(2) infinite}
+.c{animation:flip 3s ease-in-out infinite;transform-origin:195px 106px}
+@keyframes blink{50%{opacity:0}}
+@keyframes flip{0%,60%,100%{transform:rotate(0)}30%{transform:rotate(-8deg)}}
+</style>
+<rect x="2" y="2" width="386" height="166" rx="14" fill="#0f0f12" stroke="#7c3aed" stroke-width="4"/>
+<text x="195" y="40" font-size="21" fill="#fff">BAR DAS MITOLOGIAS</text>
+<text x="195" y="62" font-size="13" fill="#a78bfa">3D · cartas · Godot 4</text>
+<g class="c">
+<rect x="140" y="80" width="34" height="50" rx="5" fill="#f87171" transform="rotate(-14 157 105)"/>
+<rect x="178" y="78" width="34" height="50" rx="5" fill="#facc15"/>
+<rect x="216" y="80" width="34" height="50" rx="5" fill="#4ade80" transform="rotate(14 233 105)"/>
+<text x="195" y="110" font-size="18" fill="#0f0f12">+4</text>
+</g>
+<text class="t" x="195" y="152" font-size="15" fill="#a78bfa">▶ VER NO GITHUB</text>
+</svg>

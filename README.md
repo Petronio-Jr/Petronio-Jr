@@ -50,13 +50,12 @@ Lançamento previsto para **2027 ou 2028**
 
 <br><br><br>
 
-<p><img src="./t-game.svg" width="600" alt="Bug Hunt" /></p>
+<p><img src="./t-game.svg" width="600" alt="Meus Jogos" /></p>
 
 <br>
 
-<a href="https://petronio-jr.github.io/Petronio-Jr/">
-  <img src="./jogo.svg" width="100%" alt="Clique para jogar Bug Hunt" />
-</a>
+<a href="https://github.com/Petronio-Jr/Jogo-2d-feito-na-Godot-Engine"><img src="./jogo-guarda.svg" width="49%" alt="A Última Guarda Real: jogo 2D top-down feito na Godot" /></a>
+<a href="https://github.com/Petronio-Jr/Jogo_3D_Bar_das_Mitologias"><img src="./jogo-bar.svg" width="49%" alt="Bar das Mitologias: jogo de cartas 3D feito na Godot" /></a>
 
 <br><br><br>
 
